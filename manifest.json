@@ -1,0 +1,9 @@
+{
+  "id": "brightbase-sync",
+  "name": "Brightbase",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Sends your notes to your Brightbase G-Brain as you write. Only reads your vault, never changes it.",
+  "author": "Brightbase",
+  "isDesktopOnly": false
+}

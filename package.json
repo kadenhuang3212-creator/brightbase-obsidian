@@ -1,0 +1,15 @@
+{
+  "name": "brightbase-obsidian-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Brightbase plugin for Obsidian: sends a vault's notes to a Brightbase G-Brain. Read-only.",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "tsc --noEmit -p ."
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "obsidian": "1.16.0",
+    "typescript": "5.9.3"
+  }
+}
